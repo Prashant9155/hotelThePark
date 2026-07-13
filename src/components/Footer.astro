@@ -1,0 +1,68 @@
+---
+// src/components/Footer.astro
+---
+
+<footer
+  class="bg-[#07080c] border-t border-white/5 text-slate-500 text-xs py-20 px-6"
+>
+  <div
+    class="max-w-7xl mx-auto grid md:grid-cols-12 gap-12 items-start text-sm mb-16"
+  >
+    <div class="md:col-span-5 space-y-4">
+      <h4 class="text-white font-serif text-xl tracking-widest">
+        THE PARK HOTEL
+      </h4>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=The+Park+Hotel+Mithanpura+Muzaffarpur"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group text-slate-400 font-light text-xs leading-relaxed max-w-xs block"
+      >
+        📍 1st and 2nd Floor, 35, Jubba Sahani Park Market,<br />
+        Club Road, Mithanpura, Muzaffarpur, Bihar 842002<br />
+        <span
+          class="text-[10px] text-amber-500 font-bold mt-2 block transition-all group-hover:text-white"
+          >Initialize Custom Google Route Map →</span
+        >
+      </a>
+    </div>
+
+    <div class="md:col-span-4 space-y-3 text-xs">
+      <h5 class="text-white font-mono uppercase tracking-widest text-[10px]">
+        Security Clearance & Protocol
+      </h5>
+      <ul class="space-y-2 font-light text-slate-400 text-xs">
+        <li>• Valid government photo identification mandatory at check-in.</li>
+        <li>
+          • Executive Check-In: 02:00 PM | Settlement Check-Out: 12:00 PM.
+        </li>
+        <li>• Family-first secure atmosphere protocol strictly maintained.</li>
+      </ul>
+    </div>
+
+    <div class="md:col-span-3 md:text-right space-y-2 text-xs font-mono">
+      <h5 class="text-white uppercase tracking-widest text-[10px]">
+        Digital Integrity Protocol
+      </h5>
+      <p class="text-slate-600 text-[10px] font-light leading-relaxed">
+        Engineered for premium loading efficiency and optimized for elite search
+        engine ranking. This platform operates on a secure data pipeline that
+        completely respects guest anonymity, deploying zero invasive tracking
+        scripts or background analytics.
+      </p>
+    </div>
+  </div>
+
+  <div
+    class="max-w-7xl mx-auto pt-8 border-t border-white/5 text-center text-[11px] text-slate-600 flex flex-col sm:flex-row justify-between items-center gap-4"
+  >
+    <p>
+      © {new Date().getFullYear()} The Park Hotel & Restaurant. All constitutional
+      rights protected.
+    </p>
+    <p class="tracking-wider uppercase text-[10px] font-semibold">
+      Architected by <span class="text-amber-500 font-bold"
+        >Prashant Kumar</span>
+    </p>
+  </div>
+</footer>

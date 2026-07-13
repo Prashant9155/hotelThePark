@@ -1,0 +1,55 @@
+---
+// src/pages/index.astro
+import '../styles/global.css';
+import Navigation from '../components/Navigation.astro';
+import Hero from '../components/Hero.astro';
+import Legacy from '../components/Legacy.astro';
+import Accommodations from '../components/Accommodations.astro';
+import Dining from '../components/Dining.astro';
+import Banquets from '../components/Banquets.astro';
+import InteractiveGallery from '../components/InteractiveGallery.jsx';
+import Footer from '../components/Footer.astro';
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth bg-[#f7f7f7]">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- ADVANCED METADATA PROTOCOL FOR SEO -->
+    <title>The Park Hotel & Restaurant | Luxury Suites & Banquets Muzaffarpur</title>
+    <meta name="description" content="Experience high-end heritage hospitality at The Park Hotel, Mithanpura, Muzaffarpur. Featuring premier suites, iconic multi-cuisine fine dining, and grand event banquets next to Jubba Sahni Park." />
+    <meta name="keywords" content="The Park Hotel Muzaffarpur, Luxury Hotels Mithanpura, Best Restaurant Muzaffarpur, Banquet Hall Club Road, MLC Hotel Muzaffarpur" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph Metadata (Social Sharing Integration) -->
+    <meta property="og:title" content="The Park Hotel & Restaurant | Muzaffarpur's Finest Legacy" />
+    <meta property="og:description" content="Immersive boutique living spaces and legendary multi-cuisine mastery located inside the premium Club Road corridor." />
+    <meta property="og:type" content="website" />
+    
+    <!-- Google Fonts Injections for Editorial Luxury Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Plus+Jakarta+Sans:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="text-[#e2e8f0] font-sans overflow-x-hidden selection:bg-amber-700 selection:text-white">
+    
+    <Navigation />
+    <main>
+      <Hero />
+      <Legacy />
+      <Accommodations />
+      <Dining />
+      <Banquets />
+      <section id="gallery" class="py-32 bg-[#0f111a] border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+          <InteractiveGallery client:load />
+        </div>
+      </section>
+    </main>
+    <Footer />
+    
+  </body>
+</html>

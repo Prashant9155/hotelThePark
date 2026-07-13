@@ -1,0 +1,59 @@
+---
+// src/components/Hero.astro
+---
+<section class="relative min-h-screen flex items-center bg-[#0b0d12] pt-24 overflow-hidden px-6">
+  
+  <!-- BACKGROUND DEPTH LAYER INTEGRATION -->
+  <div class="absolute inset-0 z-0 opacity-30 pointer-events-none">
+    <!-- Asymmetric Top Right Overlay Image -->
+    <img 
+      src="/images/hero-bg-luxury.webp" 
+      alt="The Park Hotel Grand Exterior Backdrop" 
+      class="absolute top-12 right-[-5%] w-[60%] h-[75vh] object-cover rounded-sm  mix-blend-lighten animate-[fadeIn_1s_ease-out]"
+    />
+    <!-- Asymmetric Bottom Left Overlay Image -->
+    <img 
+      src="/images/night-view.webp" 
+      alt="Ambient Luxury Suite Architectural Shadowing" 
+      
+      class="absolute bottom-[-10%] left-[5%] w-[35%] h-[50vh] object-cover rounded-sm filter brightness-85 border border-white/5 hidden md:block"
+    />
+  </div>
+
+  <!-- LAYERED TEXT PLATFORM OVERLAY (Z-10 FOR POSITIONING ABOVE GRAPHICS) -->
+  <div class="relative z-10 max-w-7xl mx-auto w-full grid lg:grid-cols-12 gap-12 py-16">
+    <div class="lg:col-span-8 space-y-8 flex flex-col justify-center">
+      <div class="inline-flex items-center space-x-3 text-amber-400 font-mono tracking-[0.3em] uppercase text-xs">
+        <span class="w-12 h-px bg-amber-500/50"></span>
+        <span>A Landmark Era Resurfaces</span>
+      </div>
+      
+      <h1 class="text-5xl sm:text-6xl md:text-8xl font-serif font-light tracking-tight leading-[0.95] text-white">
+        The Zenith of <br />
+        <span class="italic text-amber-400 font-extralight pr-4">Bespoke Boutique</span> Living
+      </h1>
+      
+      <p class="text-slate-200 font-light text-sm md:text-base max-w-xl leading-relaxed">
+        Commanding the heart of Mithanpura next to Jubba Sahni Park, The Park fuses rigorous high-society legacy architectural concepts with custom contemporary design parameters.
+      </p>
+
+      <div class="pt-6 flex flex-col sm:flex-row gap-4 max-w-md">
+        <a href="#rooms" class="bg-amber-600 hover:bg-amber-700 text-white text-xs uppercase tracking-[0.2em] font-bold px-8 py-5 transition-all duration-300 shadow-xl text-center flex-1">
+          Explore Living Spaces
+        </a>
+        <a href="#dining" class="bg-slate-900 hover:bg-slate-800 text-slate-300 border border-white/10 text-xs uppercase tracking-[0.2em] font-bold px-8 py-5 transition-all duration-300 text-center flex-1">
+          Explore Fine Dining
+        </a>
+      </div>
+    </div>
+    
+    <div class="lg:col-span-4 flex items-end justify-start lg:justify-end">
+      <div class="border-l-2 border-amber-500/20 pl-6 py-4 space-y-2 max-w-xs font-mono">
+        <span class="text-xs uppercase text-slate-300 tracking-widest font-bold">Premium Proximity</span>
+        <p class="text-xs text-slate-200 font-light leading-relaxed">
+          Strategically located exactly 2.6 KM from Muzaffarpur Junction Railway Station for elite ease of transport connectivity.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

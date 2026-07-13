@@ -1,0 +1,33 @@
+---
+// src/components/Navigation.astro
+const whatsappNumber = "919999999999";
+const message = encodeURIComponent("Greetings, I am requesting to coordinate premium arrangements at The Park Hotel.");
+---
+<header class="fixed top-0 left-0 w-full z-50 bg-[#0b0d12]/80 backdrop-blur-xl border-b border-white/5">
+  <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+    <a href="#" class="group flex flex-col tracking-tight">
+      <span class="text-2xl font-serif font-light tracking-[0.2em] text-white group-hover:text-amber-400 transition-colors duration-300">THE PARK</span>
+      <span class="text-[9px] uppercase tracking-[0.4em] text-amber-500 font-semibold transition-transform duration-500 group-hover:translate-x-1">MITHANPURA</span>
+    </a>
+    
+    <nav class="hidden lg:flex items-center space-x-10 text-[11px] uppercase tracking-[0.2em] font-medium text-slate-400">
+      <a href="#legacy" class="hover:text-white transition-colors">The Legacy</a>
+      <a href="#rooms" class="hover:text-white transition-colors">Suites</a>
+      <a href="#dining" class="hover:text-white transition-colors">Dining</a>
+      <a href="#banquets" class="hover:text-white transition-colors">Banquets</a>
+      <a href="#gallery" class="hover:text-white transition-colors">Gallery</a>
+    </nav>
+
+    <div class="flex items-center space-x-4">
+      <a 
+        href={`https://wa.me/${whatsappNumber}?text=${message}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="relative inline-flex items-center justify-center bg-transparent border border-amber-500/30 px-6 py-3 overflow-hidden text-xs uppercase tracking-widest font-bold text-amber-400 transition-all duration-300 hover:border-amber-400 group rounded-sm"
+      >
+        <span class="absolute inset-0 w-full h-full bg-amber-500/10 scale-x-0 group-hover:scale-x-100 group-hover:origin-left transition-transform duration-500 ease-out"></span>
+        <span class="relative z-10">Reserve Suite</span>
+      </a>
+    </div>
+  </div>
+</header>

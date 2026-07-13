@@ -1,0 +1,64 @@
+---
+// src/components/Accommodations.astro
+const rooms = [
+  {
+    title: "Deluxe Executive Domain",
+    price: "₹2,500",
+    size: "120 sq.ft Lounge",
+    img: "/images/room-2.webp",
+    tag: "image_deluxe_executive_domain_suite",
+    desc: "Refined ergonomic planning customized cleanly for transient corporate commanders looking for seamless high-performance travel workspace environments."
+  },
+  {
+    title: "Grand Sovereign Suite",
+    price: "₹4,000",
+    size: "480 sq.ft Dual Chamber",
+    img: "/images/room-1.webp",
+    tag: "image_grand_sovereign_suite_interior",
+    desc: "An expansive dual-chamber masterpiece featuring tailored imperial lounge seating, private structural dynamics, and complete luxury bedding arrays."
+  }
+];
+---
+<section id="rooms" class="py-32 bg-[#0b0d12] px-6">
+  <div class="max-w-7xl mx-auto space-y-20">
+    <div class="flex flex-col md:flex-row md:items-end justify-between border-b border-white/5 pb-10 gap-6">
+      <div class="space-y-3">
+        <span class="text-xs uppercase tracking-[0.3em] font-mono text-amber-500 font-bold block">Private Living Retainers</span>
+        <h2 class="text-4xl md:text-6xl font-serif font-light text-white tracking-tight">Imperial Architectural Suites</h2>
+      </div>
+      <p class="text-slate-400 max-w-sm text-xs font-light tracking-wide leading-relaxed">
+        Every residential chamber is configured with absolute complete acoustic sound barriers, independent climate zones, and dedicated premium high-end hardware styling elements.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-16">
+      {rooms.map((room) => (
+        <div class="group flex flex-col bg-[#0f111a] border border-white/5 rounded-sm overflow-hidden hover:border-amber-500/30 transition-all duration-500">
+          <div class="h-80 bg-slate-950 relative overflow-hidden flex items-center justify-center text-slate-700 font-mono text-[10px]">
+            <img 
+              src={room.img} 
+              alt={room.title} 
+              class="w-full h-full object-cover filter brightness-90 group-hover:scale-105 transition-transform duration-700 ease-out" 
+            />
+            <div class="absolute top-6 left-6 bg-[#0b0d12]/90 backdrop-blur border border-white/10 px-4 py-1 text-[9px] uppercase tracking-widest text-amber-400 font-bold">
+              {room.size}
+            </div>
+          </div>
+          <div class="p-10 space-y-6 flex-1 flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="flex justify-between items-baseline">
+                <h3 class="text-2xl font-serif font-normal text-white group-hover:text-amber-400 transition-colors duration-300">{room.title}</h3>
+                <span class="text-xl font-serif text-amber-400 font-bold">{room.price}<span class="text-[9px] font-sans font-normal uppercase tracking-widest text-slate-500 block text-right">/ night</span></span>
+              </div>
+              <p class="text-slate-400 text-sm font-light leading-relaxed">{room.desc}</p>
+            </div>
+            <div class="pt-6 border-t border-white/5 flex items-center justify-between text-xs font-bold uppercase tracking-widest">
+              <span class="text-slate-500 font-mono font-normal">24/7 Butler Ready</span>
+              <a href="https://wa.me/919999999999" target="_blank" class="text-amber-400 hover:text-white transition-colors">Verify Availability →</a>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
